@@ -12,6 +12,9 @@
           <div class="event-info">
             <h4 class="q-ma-none">{{ formatDate(event.date) }} od {{ event.time }}</h4>
             <h5 class="q-ma-none q-mt-sm">{{ event.location }}</h5>
+            <div v-if="event.note" class="event-note">
+              {{ event.note }}
+            </div>
           </div>
           <div class="poster-wrapper">
             <div v-if="event.poster_id" class="poster-container">
@@ -85,5 +88,20 @@ const placeholderText = "Plakát na tuto akci se připravuje";
 .event-info {
   flex: 1;
   padding-right: 2rem;
+}
+
+.event-note {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  background: #310909;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90px;
 }
 </style>
