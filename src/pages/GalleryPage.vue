@@ -29,8 +29,16 @@
               class="column justify-center"
               style="padding: 0;"
             >
+              <video
+                v-if="media.type === 'video' && isDriveVideo(media.id)"
+                :src="videoUrl(media.id)"
+                :poster="photoUrl(media.poster_id)"
+                type="video/mp4"
+                controls
+                style="width: 100%; height: 650px; object-fit: contain;"
+              />
               <q-video
-                v-if="media.type === 'video'"
+                v-else-if="media.type === 'video'"
                 :src="videoUrl(media.id)"
                 :poster="photoUrl(media.poster_id)"
                 controls
@@ -81,7 +89,47 @@ import data from 'src/assets/events.json';
 import { formatDate, parseLocalDate } from 'src/utils/date';
 
 const photoUrl = (fileId) => `https://lh3.googleusercontent.com/d/${fileId}`;
-const videoUrl = (fileId) => `https://www.youtube.com/embed/${fileId}`;
+const isDriveVideo = (fileId) => /^https:\/\/drive\.google\.com\//.test(fileId);
+const parseYouTubeId = (fileId) => {
+  try {
+    const url = new URL(fileId);
+    const pathname = url.pathname.replace(/^\//, '');
+
+    if (url.hostname.includes('youtu.be')) {
+      return pathname.split('/')[0];
+    }
+
+    const idFromQuery = url.searchParams.get('v');
+    const idFromPath = pathname.match(/^(?:embed|shorts)\/([^/]+)/)?.[1];
+    const idFromShortsPath = pathname.split('/').find((segment) => segment.length > 0 && /^[A-Za-z0-9_-]{11}$/.test(segment));
+
+    return idFromQuery || idFromPath || idFromShortsPath || fileId;
+  } catch {
+    return fileId;
+  }
+};
+const driveVideoId = (fileId) => {
+  try {
+    const url = new URL(fileId);
+    const idFromPath = url.pathname.match(/\/file\/d\/([^/]+)/)?.[1];
+    const idFromQuery = url.searchParams.get('id');
+
+    return idFromPath || idFromQuery || fileId;
+  } catch {
+    return fileId;
+  }
+};
+const videoUrl = (fileId) => {
+  if (isDriveVideo(fileId)) {
+    return `https://drive.usercontent.google.com/download?id=${driveVideoId(fileId)}&export=media`;
+  }
+
+  if (fileId.startsWith('https')) {
+    return `https://www.youtube.com/embed/${parseYouTubeId(fileId)}`;
+  }
+
+  return `https://www.youtube.com/embed/${fileId}`;
+};
 const getId = (eventDate) => parseInt(eventDate.replaceAll('-', ''), 10);
 
 const today = new Date();

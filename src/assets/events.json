@@ -165,7 +165,18 @@
         "date": "2026-07-10",
         "time": "19:00",
         "location": "Restaurace Chalupa, Rovina",
-        "poster_id": "1wI2ON6XQoT0hyXlqFqso_LVSH1Ph7sDE"
+        "poster_id": "1wI2ON6XQoT0hyXlqFqso_LVSH1Ph7sDE",
+        "gallery": [
+            {"type":"video", "id": "TEAryQDogDw"},
+            {"type":"video", "id": "ighFSs-_2Rs"},
+            {"type":"video", "id": "https://youtu.be/Jbmvo2uRqqw"},
+            {"type":"video", "id": "https://youtu.be/42McsSoCcH0"},
+            {"type":"video", "id": "T8brUuKoK1I"},
+            {"type":"video", "id": "https://youtu.be/KC-CTq6MuJk"},
+            {"type":"video", "id": "https://youtu.be/HXYxFi2Adzg"},
+            {"type":"video", "id": "https://youtu.be/KbcuAYtzHIs"},
+            {"type":"video", "id": "https://youtu.be/EogFnljGDck"}
+        ]
     },
     {
         "date": "2026-07-23",
@@ -177,7 +188,10 @@
         "date": "2026-07-30",
         "time": "19:00",
         "location": "Autocamp Beroun Na hrázi",
-        "poster_id": "1U9p18ut6V8RRlSEPahB6Imhg_rTFOp6s"
+        "poster_id": "1U9p18ut6V8RRlSEPahB6Imhg_rTFOp6s",
+        "gallery": [
+            {"type":"video", "id": "p2_QCENM_Rs"}
+        ]
     },
     {
         "date": "2026-08-01",
