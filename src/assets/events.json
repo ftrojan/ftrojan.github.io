@@ -204,5 +204,18 @@
         "time": "19:00",
         "location": "Autocamp Beroun Na hrázi",
         "poster_id": "1RQxlUIu9cgC0688Fvk438nymRrn47lMA"
+    },
+    {
+        "date": "2026-09-04",
+        "time": "18:00",
+        "location": "Autocamp Beroun Na hrázi",
+        "poster_id": "1DdtaDkPx6-BDfxuwhSWz6boQAWJuwx1d",
+        "note": "Čekáme na potvrzení"
+    },
+    {
+        "date": "2026-09-25",
+        "time": "18:00",
+        "location": "Restaurace Chalupa, Rovina",
+        "poster_id": "1UsoJSJ6bEuc7JESrldN8zF6V_44mtB08"
     }
 ]
