@@ -225,11 +225,16 @@
     {
         "date": "2026-11-07",
         "time": "18:00",
-        "location": "Restaurace Žloukovice"
+        "location": "Restaurace Žloukovice",
+        "poster_id": "1MLnmeEqZbHEYi-8EDte5VxP0SouWiF9O",
+        "gallery": [
+          {"type": "image", "id":  "1SpqQIyJU-gxoVKYSM27Rb5NEMj-hRSNY"}
+        ]
     },
     {
-        "date": "2027-01-30",
+        "date": "2027-01-29",
         "time": "18:00",
-        "location": "Kulturní zařízení v Loděnici - malý sál"
+        "location": "Kulturní zařízení v Loděnici - malý sál",
+        "poster_id": "1aw8NwSEuaw66gEwkSOolt5CilvGPy39S"
     }
 ]
