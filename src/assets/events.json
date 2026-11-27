@@ -209,13 +209,27 @@
         "date": "2026-09-04",
         "time": "18:00",
         "location": "Autocamp Beroun Na hrázi",
-        "poster_id": "1DdtaDkPx6-BDfxuwhSWz6boQAWJuwx1d",
-        "note": "Čekáme na potvrzení"
+        "poster_id": "1DdtaDkPx6-BDfxuwhSWz6boQAWJuwx1d"
     },
     {
         "date": "2026-09-25",
         "time": "18:00",
         "location": "Restaurace Chalupa, Rovina",
         "poster_id": "1UsoJSJ6bEuc7JESrldN8zF6V_44mtB08"
+    },
+    {
+        "date": "2026-10-02",
+        "time": "18:00",
+        "location": "Restaurace Chalupa, Rovina"
+    },
+    {
+        "date": "2026-11-07",
+        "time": "18:00",
+        "location": "Restaurace Žloukovice"
+    },
+    {
+        "date": "2027-01-30",
+        "time": "18:00",
+        "location": "Kulturní zařízení v Loděnici - malý sál"
     }
 ]
